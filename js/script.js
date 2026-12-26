@@ -1,0 +1,1 @@
+console.log("IT Support Portal loaded successfully!");
